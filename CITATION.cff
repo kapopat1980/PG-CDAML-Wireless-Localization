@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental package, please cite the associated manuscript and archived release."
+title: "PG-CDAML Reproducibility Package"
+type: software
+authors:
+  - family-names: "Popat"
+    given-names: "Kalpesh"
+  - family-names: "Meva"
+    given-names: "Divyakant"
+version: "1.0.0"
+date-released: "2026-12-09"
+repository-code: "REPLACE_WITH_GITHUB_URL"
+abstract: "Reproducibility materials for physics-guided cross-domain wireless localization experiments using public Wi-Fi CSI and UWB CIR benchmarks."
+keywords:
+  - indoor localization
+  - Wi-Fi CSI
+  - UWB CIR
+  - domain adaptation
+  - wireless sensing
